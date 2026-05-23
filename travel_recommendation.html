@@ -15,9 +15,9 @@
             <div id="nav">
                 <a id="logo_icon" href="travel_recommendation.html" style="text-decoration: none;">Traveloko</a>
                 <div class="header_nav">
-                    <a href="travel_recommendation.html">Home</a>
-                    <a href="about_us.html">About Us</a>
-                    <a href="contact_us.html">Contact Us</a>
+                    <a href="#" id="homeLink">Home</a>
+                    <a href="#" id="aboutLink">About Us</a>
+                    <a href="#" id="contactLink">Contact Us</a>
                 </div>
                 <!-- Search bar -->
                 <div id="search_bar">
@@ -28,36 +28,37 @@
             </div>
         </div>
         <div id="content_wrapper">
-    
+            <!-- Sidebar  -->
             <div id="sidebar">
                 <div class="sidebar-item">
-                    <a href="home.html">
+                    <a href="#" class="sidebar-link" data-page="home">
                         <span class="material-symbols-outlined">
                             home
                         </span>
                     </a>
                 </div>
                 <div class="sidebar-item">
-                    <a href="about_us.html">
+                    <a href="#" class="sidebar-link" data-page="about">
                         <span class="material-symbols-outlined">
                             groups
                         </span>
                     </a>
                 </div>
                 <div class="sidebar-item">
-                    <a href="contact_us.html">
+                    <a href="#" class="sidebar-link" data-page="contact">
                         <span class="material-symbols-outlined">
                             call
                         </span>
                     </a>
                 </div>
             </div>
-        
+            <!-- Main Content -->
             <div id="main_body">
-                <h1>Discover Your Next Adventure with Traveloko</h1>
-                <p>Explore the world with us.. Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam doloremque magni nesciunt quae dolorum magnam esse fugiat rerum, ullam maxime sunt in, illum saepe perferendis enim repellendus, possimus molestiae beatae..</p>
+                <div id="content">
+                    <h1>Discover Your Next Adventure with Traveloko</h1>
+                    <p>Explore the world with us.. Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam doloremque magni nesciunt quae dolorum magnam esse fugiat rerum, ullam maxime sunt in, illum saepe perferendis enim repellendus, possimus molestiae beatae..</p>
+                </div>
             </div>
-           
             <div id="recommendation_results"></div>
         </div>
     </div>
