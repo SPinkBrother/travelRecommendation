@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Traveloko</title>
+    <!-- TODO: style css -->
+    <link rel="stylesheet" href="./assest/style/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+
+<body>
+    <div id="main">
+        <div id="header">
+            <div id="nav">
+                <a id="logo_icon" href="travel_recommendation.html" style="text-decoration: none;">Traveloko</a>
+                <div class="header_nav">
+                    <a href="travel_recommendation.html" id="homeLink">Home</a>
+                    <a href="about_us.html">About Us</a>
+                    <a href="contact_us.html">Contact Us</a>
+                </div>
+                <!-- Search bar -->
+                <div id="search_bar">
+                    <input id="searchInput" type="text" placeholder="Enter a keyword or place">
+                    <button id="searchBtn" type="button">Search</button>
+                    <button id="clearBtn" type="button">Clear</button>
+                </div>
+            </div>
+        </div>
+        <div id="content_wrapper">
+            <!-- Sidebar  -->
+            <div id="sidebar">
+                <div class="sidebar-item">
+                    <a href="#" class="sidebar-link" data-page="home">
+                        <span class="material-symbols-outlined">
+                            home
+                        </span>
+                    </a>
+                </div>
+                <div class="sidebar-item">
+                    <a href="#" class="sidebar-link" data-page="about">
+                        <span class="material-symbols-outlined">
+                            groups
+                        </span>
+                    </a>
+                </div>
+                <div class="sidebar-item">
+                    <a href="#" class="sidebar-link" data-page="contact">
+                        <span class="material-symbols-outlined">
+                            call
+                        </span>
+                    </a>
+                </div>
+            </div>
+            <!-- Main Content -->
+            <div id="main_body">
+                <div id="content">
+                    <h1>About Us</h1>
+                    <p>Learn more about Traveloko and our mission to help you discover the world.</p>
+                    <p>Feel free to explore our business and learn more about what we offer!</p>
+                    <div id="about_container">
+                        <div class="items">
+                            <h2>OUR TEAM
+                                <span class="material-symbols-outlined">account_circle</span>
+                            </h2>
+                        </div>
+                        <div class="items">
+                            <h3>Anh Nguyen</h3>
+                            <p>Java Dev</p>
+                        </div>
+                        <div class="items">
+                            <h3>Nguyen Anh</h3>
+                            <p>Python Dev</p>
+                        </div>
+                        <div class="items">
+                            <h3>Nguyen Tako</h3>
+                            <p>Design Lead</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="recommendation_results"></div>
+        </div>
+    </div>
+
+    <script src="./assest/script/script.js"></script>
+</body>
+
+</html>

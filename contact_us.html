@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Traveloko</title>
+    <!-- TODO: style css -->
+    <link rel="stylesheet" href="./assest/style/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+
+<body>
+    <div id="main">
+        <div id="header">
+            <div id="nav">
+                <a id="logo_icon" href="travel_recommendation.html" style="text-decoration: none;">Traveloko</a>
+                <div class="header_nav">
+                    <a href="#" id="homeLink">Home</a>
+                    <a href="#" id="aboutLink">About Us</a>
+                    <a href="#" id="contactLink">Contact Us</a>
+                </div>
+                <!-- Search bar -->
+                <div id="search_bar">
+                    <input id="searchInput" type="text" placeholder="Enter a keyword or place">
+                    <button id="searchBtn" type="button">Search</button>
+                    <button id="clearBtn" type="button">Clear</button>
+                </div>
+            </div>
+        </div>
+        <div id="content_wrapper">
+            <!-- Sidebar  -->
+            <div id="sidebar">
+                <div class="sidebar-item">
+                    <a href="#" class="sidebar-link" data-page="home">
+                        <span class="material-symbols-outlined">
+                            home
+                        </span>
+                    </a>
+                </div>
+                <div class="sidebar-item">
+                    <a href="#" class="sidebar-link" data-page="about">
+                        <span class="material-symbols-outlined">
+                            groups
+                        </span>
+                    </a>
+                </div>
+                <div class="sidebar-item">
+                    <a href="#" class="sidebar-link" data-page="contact">
+                        <span class="material-symbols-outlined">
+                            call
+                        </span>
+                    </a>
+                </div>
+            </div>
+            <!-- Main Content -->
+            <div id="main_body">
+                <div id="content">
+                    <h1>Contact Us</h1>
+                    <p>Have a question or need travel help? Send your message and we'll get back to you shortly.</p>
+                    <div id="contact_container">
+                        <form class="box_wrap" id="contactForm">
+                            <p>Name</p>
+                            <input id="contactName" type="text" placeholder="Enter your name" required>
+                            <p>Email</p>
+                            <input id="contactEmail" type="email" placeholder="Enter your email" required>
+                            <p>Message</p>
+                            <textarea id="contactMessage" placeholder="Enter your message" required></textarea>
+                            <button type="submit">Submit</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div id="recommendation_results"></div>
+        </div>
+    </div>
+
+    <script src="./assest/script/script.js"></script>
+</body>
+
+</html>
