@@ -20,7 +20,7 @@
 
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
-    background: url("./test.jpg") no-repeat center center fixed;
+    background: url("/travelRecommendation/assest/img/test.jpg") no-repeat center center fixed;
     background-size: cover;
     color: white;
 }
